@@ -1,8 +1,12 @@
+
+***
 ## Base URL
 
 https://mefit-production.up.railway.app/api/v1
 Reference
 The MeFit API is organized around REST. Our API has easy to understand and predicitible resource-oriented URLs, accepts request bodies, returns JSON-encoded responses, and uses standard HTTPS response codes, authentication and verbs.
+
+***
 
 
 ## Endpoints
@@ -36,3 +40,8 @@ GET Workout data
 Replace {id} with your numerical id value 
 Header method: GET
 https://mefit-production.up.railway.app/api/v1/goal/{id}/{exercise}||{program}  
+***
+
+***
+
+***
