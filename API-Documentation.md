@@ -1,5 +1,3 @@
-# API Documentation 
-
 ## Base URL
 
 https://mefit-production.up.railway.app/api/v1
